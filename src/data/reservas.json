@@ -1,0 +1,5 @@
+[
+  { "barbero_id": 1, "fecha": "2026-08-20", "hora": "11:30" },
+  { "barbero_id": 1, "fecha": "2026-08-20", "hora": "16:00" },
+  { "barbero_id": 2, "fecha": "2026-08-20", "hora": "10:00" }
+]

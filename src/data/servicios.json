@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Corte clásico",
+    "precio": 8000,
+    "duracion_minutos": 30,
+    "descripcion": "Corte tradicional a tijera y máquina"
+  },
+  {
+    "id": 2,
+    "nombre": "Corte + barba",
+    "precio": 12000,
+    "duracion_minutos": 45,
+    "descripcion": "Corte completo con arreglo de barba"
+  },
+  {
+    "id": 3,
+    "nombre": "Diseño y afeitado",
+    "precio": 10000,
+    "duracion_minutos": 40,
+    "descripcion": "Diseño personalizado con afeitado a navaja"
+  }
+]
